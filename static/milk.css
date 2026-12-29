@@ -1,0 +1,125 @@
+/* 基本樣式 */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #FFF9E6; /* 米黃色背景 */
+    color: #4A4A4A; /* 深灰色文字 */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+}
+
+h1 {
+    font-size: 32px;
+    color: #D1B28E; /* 米黃深色 */
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 24px;
+    color: #D1B28E;
+    margin-top: 30px;
+}
+
+.slider-container {
+    margin: 15px 0;
+    width: 67%; /* 讓範圍條容器寬度適應 67% */
+    text-align: center;
+}
+
+label {
+    font-size: 18px;
+    color: #4A4A4A;
+}
+
+.slider {
+    width: 100%;
+    height: 10px;
+    -webkit-appearance: none;
+    background: #E3D7B9; /* 淡米黃背景 */
+    border-radius: 5px;
+    outline: none;
+    transition: background 0.3s;
+}
+
+.slider:hover {
+    background: #D1C79B; /* 淺金色背景 */
+}
+
+.slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    background: #C5A14A; /* 黃褐色 */
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.output {
+    margin-top: 5px;
+    font-size: 20px;
+    color: #C5A14A;
+}
+
+button {
+    padding: 12px 30px;
+    margin: 15px 5px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #C5A14A; /* 黃褐色 */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #B28A3C; /* 深黃褐色 */
+}
+
+button:focus {
+    outline: none;
+}
+
+#result {
+    font-size: 22px;
+    color: #8A6D4B; /* 深棕色 */
+    font-weight: bold;
+}
+
+/* Container for the buttons */
+.button-container {
+    display: flex;
+    justify-content: center;
+}
+
+/* 響應式設計 */
+@media screen and (max-width: 768px) {
+    .slider-container {
+        width: 90%; /* 小螢幕下範圍條容器寬度 */
+    }
+    
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    button {
+        width: 100%;
+        padding: 15px;
+    }
+}
+/* Preserve the original warm palette and range-slider layout. */
+body{height:auto;min-height:100vh;box-sizing:border-box;padding:20px 12px;justify-content:center}
+button:focus-visible,.slider:focus-visible{outline:2px solid #8a6d4b;outline-offset:4px}
+.slider::-moz-range-thumb{width:20px;height:20px;background:#C5A14A;border:0;border-radius:50%}
+#result{min-height:1.4em;text-align:center}
+.disclaimer{color:#6b5c4c;font-size:13px;text-align:center}
+@media(max-width:768px){button{width:auto} .slider-container{width:90%}}
