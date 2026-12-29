@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>牛奶品質測量器</title>
+    <link rel="stylesheet" href="/static/milk.css">
+    <style>
+        .slider-container {
+            margin: 20px 0;
+        }
+        .slider {
+            width: 100%;
+        }
+        .output {
+            margin-top: 5px;
+            font-weight: bold;
+        }
+        button {
+            padding: 10px 20px;
+            margin: 10px 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1>牛奶品質測量器</h1>
+    
+    <div class="slider-container">
+        <label for="slider1">溫度</label>
+        <input type="range" id="slider1" class="slider" min="34" max="70" step="1" value="34">
+        <span class="output" id="value1">34</span>
+    </div>
+
+    <div class="slider-container">
+        <label for="slider2">口感(0:無 1:有)</label>
+        <input type="range" id="slider2" class="slider" min="0" max="1" step="1" value="0">
+        <span class="output" id="value2">0</span>
+    </div>
+
+    <div class="slider-container">
+        <label for="slider3">氣味(0:無 1:有)</label>
+        <input type="range" id="slider3" class="slider" min="0" max="1" step="1" value="0">
+        <span class="output" id="value3">0</span>
+    </div>
+
+    <div class="slider-container">
+        <label for="slider4">脂肪(0:低脂 1:全脂)</label>
+        <input type="range" id="slider4" class="slider" min="0" max="1" step="1" value="0">
+        <span class="output" id="value4">0</span>
+    </div>
+
+    <div class="slider-container">
+        <label for="slider5">濁度(0:清澈 1:混濁)</label>
+        <input type="range" id="slider5" class="slider" min="0" max="1" step="1" value="0">
+        <span class="output" id="value5">0</span>
+    </div>
+
+    <div class="slider-container">
+        <label for="slider6">顏色</label>
+        <input type="range" id="slider6" class="slider" min="240" max="255" step="1" value="240">
+        <span class="output" id="value6">240</span>
+    </div>
+
+    <!-- 兩個按鈕 -->
+    <div>
+        <button id="resetBtn">重置範圍條</button>
+        <button id="checkMilkBtn">牛奶品質預測</button>
+    </div>
+
+    <!-- 結果展示 -->
+    <h2>牛奶品質:</h2>
+    <p id="result">N/A</p>
+
+    <script src="/static/milk.js" defer></script>
+    <p class="disclaimer">課堂資料集分類示範，非食品安全檢測。</p>
+</body>
+</html>
