@@ -1,0 +1,19 @@
+{
+  "raw_rows": 1059,
+  "retained_rows": 1042,
+  "duplicate_full_rows": 976,
+  "row_split": {
+    "train_rows": 729,
+    "test_rows": 313,
+    "accuracy": 0.8115015974440895,
+    "macro_f1": 0.8075670622529452,
+    "shared_feature_patterns": 48
+  },
+  "group_split": {
+    "train_rows": 668,
+    "test_rows": 374,
+    "accuracy": 0.39572192513368987,
+    "macro_f1": 0.38695546287719046,
+    "shared_feature_patterns": 0
+  }
+}
