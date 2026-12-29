@@ -1,6 +1,6 @@
 # Milk Quality Predictor｜牛奶品質測量器
 
-A statistics course team project implemented as a three-class machine-learning web application. The original team explored the relationship between milk attributes and the dataset's grade using descriptive statistics, chi-square tests, ANOVA, and logistic regression. The project author co-developed the code and presentation as part of the team.
+A statistics course team project implemented as a three-class machine-learning web application. The project explores the relationship between milk attributes and the dataset's grade using descriptive statistics, chi-square tests, ANOVA, and logistic regression. The application was implemented by the repository author with AI-assisted development.
 
 ## Features
 
@@ -69,4 +69,4 @@ Four API/data tests passed in the development environment. The project author co
 
 ## Attribution and dataset
 
-This is a team coursework project, not a claim of sole authorship. The original report's team roster and student numbers are intentionally omitted. The project author identifies Kaggle as the dataset source. The supplied CSV contains 1,059 records and eight columns. A likely matching listing is [Milk Quality Prediction](https://www.kaggle.com/datasets/cpluzshrijayan/milkquality); the exact source version and redistribution license have not yet been verified. Verify the dataset license and team permission before public redistribution. There are no application credentials or hard-coded external tracking scripts in the supported application.
+Originally submitted as a team coursework project; the repository author developed the software with AI assistance. The original report's team roster and student numbers are intentionally omitted. The project author identifies Kaggle as the dataset source. The supplied CSV contains 1,059 records and eight columns. A likely matching listing is [Milk Quality Prediction](https://www.kaggle.com/datasets/cpluzshrijayan/milkquality); the exact source version and redistribution license have not yet been verified. The dataset remains attributed to its Kaggle source; its redistribution terms should be confirmed before further reuse. There are no application credentials or hard-coded external tracking scripts in the supported application.
